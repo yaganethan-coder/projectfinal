@@ -1,0 +1,226 @@
+body{
+  background-color: black;
+}
+section{
+            background-color: yellow;
+          color: black;  
+        }
+    h1{
+         color:white; 
+        }
+    p {
+        font-size: 16px; 
+    }
+    .routines{
+        background-color: #ffc03f;
+        color: white;
+       border-radius: 11px;
+    padding: 10px;
+    width: 50%;
+    text-align: left;
+    margin: 50px auto; 
+    }
+
+    .footer{
+        background-color: #ffc03f;
+        color: white;
+        
+        border-radius: 11px;
+    padding: 10px;
+    width: 50%;
+    text-align: left;
+    margin: 50px auto;
+    }
+    #about {
+    background-color: #ffc03f;
+    color: white;
+    border-radius: 11px;
+    padding: 10px;
+    width: 50%;
+    text-align: left;
+    margin: 50px auto;
+    }
+    .subjects{
+    background-color: #ffc03f;
+    color: white;
+    border-radius: 11px;
+    padding: 10px;
+    width: 50%;
+    text-align: left;
+    margin: 50px auto;    
+    }
+    .hobbies{
+        background-color: #ffc03f;
+        color: white;
+      
+        border-radius: 11px;
+    padding: 10px;
+    width: 50%;
+    text-align: left;
+    margin: 50px auto;
+    }
+    .contact{
+        background-color: #ffc03f;
+        color: white;
+         
+        border-radius: 11px;
+    padding: 10px;
+    width: 50%;
+    text-align: left;
+    margin: 50px auto;
+    }
+    .email{
+        background-color: #ffc03f;
+        color: white;
+        
+        border-radius: 11px;
+    padding: 10px;
+    width: 50%;
+    text-align: left;
+    margin: 50px auto;
+    }
+    header{
+        background-color: #ffc03f;
+        color: white;
+        
+        border-radius: 11px;
+    padding: 10px;
+    width: 50%;
+    text-align: left;
+    margin: 50px auto;
+    }
+    a{
+        text-decoration: none;  
+    }
+   /*  .a1{
+  background-color: #04aa6d;
+  color: #ffffff;
+  padding: 13px 29px;
+  border-radius: 19px;
+  font-size: 15px;
+  border: none;
+  box-shadow: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align:  center ;
+}
+ */
+/* .a1:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}  */
+/* .a2{
+  background-color: #04aa6d;
+  color: #ffffff;
+  padding: 13px 29px;
+  border-radius: 19px;
+  font-size: 15px;
+  border: none;
+  box-shadow: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.a2:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+} */
+/* .a3{
+  background-color: #04aa6d;
+  color: #ffffff;
+  padding: 13px 29px;
+  border-radius: 19px;
+  font-size: 15px;
+  border: none;
+  box-shadow: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.a3:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+} */
+/* .a4 {
+  background-color: #04aa6d;
+  color: #ffffff;
+  padding: 13px 29px;
+  border-radius: 19px;
+  font-size: 15px;
+  border: none;
+  box-shadow: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+} */
+
+/* .a4:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+} */
+a:hover {
+  background-color: #04aa6d;
+  color: #ffffff;
+  padding: 13px 29px;
+  border-radius: 19px;
+  font-size: 15px;
+  border: none;
+  box-shadow: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* .a5:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+   background-color: #04aa6d;
+   border-radius: 19px;
+} */
+a {
+ 
+  color:gray;
+  padding: 13px 29px;
+  
+  font-size: 15px;
+  
+ /*  transition: all 0.2s ease; */
+}
+
+.a6:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+.head{
+    font-weight: 600;
+    font-size:50px;
+    width: 50%;
+    color: white;
+}
+.text{
+    font-weight: 400;
+    font-size: 30px;
+    width: 50%;
+    color: white;
+}
+.big_div{
+    display: flex;
+    flex-direction: row;
+    width: 80%;
+    margin: 50px auto;
+    margin-bottom:  50px auto;
+
+}
+.image_div{
+     font-weight: 600;
+    font-size:50px;
+    width: 50%;
+}
+.text_div{
+     font-weight: 600;
+    font-size:50px;
+    width: 50%;
+}
+.img{
+    width: 100%;
+}
+.nav{
+    width: 60%;
+    margin: 90px auto;
+}
